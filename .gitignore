@@ -2,6 +2,9 @@
 .dev.vars*
 .env*
 *.pem
+*.key
+*.p12
+*.pfx
 !.dev.vars.example
 !.env.example
 
