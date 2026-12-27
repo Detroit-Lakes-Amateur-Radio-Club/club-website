@@ -21,7 +21,7 @@ Approved in the build plan (Dec 26, 2026); nothing is scaffolded yet:
 
 - [ ] Apply the GitHub settings in `docs/branch-protection.md`
 - [ ] Get board approval for the paid Gemini key, then add it as the `GEMINI_API_KEY` repository secret. Reviews are skipped until it exists.
-- [ ] Decide whether this repo goes public, stays private, or moves to a paid GitHub plan. Branch rules do not work on a private repo on the free plan.
+- [ ] Make this repo public (Shaun's decision, Dec 26, 2026), then turn on the `main` ruleset. GitHub refuses rulesets on a private repo on the free plan.
 - [ ] Limit the Claude GitHub App to the club's repositories
 - [ ] Google Cloud project behind that key: a budget with email alerts (Billing → Budgets & alerts), and a daily request quota on the Generative Language API (APIs & Services → Quotas) so a runaway run has a ceiling. Billing export to BigQuery only if per-run costs need a closer look; each run's job summary already shows tokens and estimated cost.
 
@@ -32,7 +32,5 @@ Approved in the build plan (Dec 26, 2026); nothing is scaffolded yet:
 
 ## 6. Source docs
 
-- [Build plan](https://claude.ai/artifact/HMtgxG998AXGjfX47QWnKJ)
-- [Scope questionnaire](https://docs.google.com/document/d/1YI0hKdQlFp6-mcFOFLXlASGYct-Bmy2tzybGpM-qUwU/edit)
-- [Design in Stitch](https://stitch.google.com/projects/10014283944156820226)
+- Build plan, scope questionnaire and Stitch design: links are kept in the Claude project, not here, because this repo is public. Ask Shaun for access.
 - `AGENTS.md`, `GOVERNANCE.md`, `docs/ai-lessons.md`

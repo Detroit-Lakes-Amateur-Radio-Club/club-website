@@ -2,7 +2,7 @@
 
 `GOVERNANCE.md` principle 6: infrastructure enforces, prompts advise. These are the settings Shaun applies by hand in GitHub (an AI can't and mustn't change them). Tick each box when done.
 
-> **Plan check first:** this repo is private on the club's free GitHub organization, and GitHub refuses rulesets there (checked Dec 27, 2026). Section 1 works only after the repo is made public or the club pays for a GitHub plan (board approval). Until then, the `.claude/settings.json` deny list and these docs are the only guardrails.
+> **Make the repo public first.** On the club's free GitHub organization, GitHub refuses rulesets while a repo is private (checked Dec 27, 2026). Until section 1 is done, the `.claude/settings.json` deny list and these docs are the only guardrails.
 
 ## 1. Ruleset for `main`
 
@@ -38,6 +38,7 @@ Settings → Actions → General:
 
 Settings → Code security:
 
+- [ ] Private vulnerability reporting: on (`SECURITY.md` sends people there)
 - [ ] Dependabot alerts: on (free for private repos)
 - [ ] Secret scanning and push protection: on, if your plan offers it for private repos. Otherwise the `secret scan` CI job (gitleaks) covers it.
 
