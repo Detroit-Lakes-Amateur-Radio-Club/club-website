@@ -1,0 +1,6 @@
+# Governance files are Owner-only; generated files are not hand-formatted.
+*.md
+.claude/
+.github/
+package-lock.json
+emdash-env.d.ts

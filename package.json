@@ -1,0 +1,38 @@
+{
+  "name": "club-website",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check && astro build",
+    "test": "node --test",
+    "lint": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "15.0.0",
+    "@astrojs/react": "7.1.11",
+    "@emdash-cms/cloudflare": "1.8.0",
+    "astro": "7.5.3",
+    "emdash": "1.8.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@cloudflare/workers-types": "5.20261223.1",
+    "cf": "1.4.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2",
+    "parse5": "8.1.1"
+  }
+}

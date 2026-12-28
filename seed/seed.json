@@ -1,0 +1,15 @@
+{
+  "$schema": "https://emdashcms.com/seed.schema.json",
+  "version": "1",
+  "meta": {
+    "name": "W0EMZ",
+    "description": "Starting content for w0emz.org",
+    "author": "Detroit Lakes Amateur Radio Club"
+  },
+  "settings": {
+    "title": "Detroit Lakes Amateur Radio Club",
+    "tagline": "WØEMZ, serving Detroit Lakes and Becker County since 1956",
+    "timezone": "America/Chicago"
+  },
+  "collections": []
+}

@@ -1,0 +1,19 @@
+---
+import { getSiteSettingsWithCacheHint } from "emdash";
+
+const { data: site, cacheHint } = await getSiteSettingsWithCacheHint();
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{site.title}</title>
+  </head>
+  <body>
+    <h1>{site.title}</h1>
+    <p>{site.tagline}</p>
+  </body>
+</html>
